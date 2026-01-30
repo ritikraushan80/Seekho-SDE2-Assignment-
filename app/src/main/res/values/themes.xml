@@ -1,0 +1,35 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.SeekhoAnime" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+        <item name="android:fitsSystemWindows">true</item>
+    </style>
+
+    <style name="Theme.SeekhoAnime" parent="Base.Theme.SeekhoAnime" />
+
+    <style name="screen_background">
+        <item name="android:background">@color/white_200</item>
+    </style>
+
+    <style name="toolbar_background">
+        <item name="android:background">@color/white</item>
+    </style>
+
+    <style name="text_color">
+        <item name="android:textColor">@color/black</item>
+    </style>
+
+    <style name="icon_tint">
+        <item name="tint">@color/black</item>
+    </style>
+
+    <style name="card_background">
+        <item name="cardBackgroundColor">@color/white</item>
+        <item name="background">@color/white</item>
+    </style>
+
+    <style name="circle_image">
+        <item name="cornerSize">10dp</item>
+    </style>
+</resources>

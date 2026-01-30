@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Seekho Anime</string>
+    <string name="broadcast_info">Broadcast Info</string>
+    <string name="see_more">See more..</string>
+    <string name="genres_info">Genres</string>
+    <string name="anime_series">Anime Series</string>
+    <string name="main_cast">Main Cast</string>
+    <string name="no_data_available_offline">No data available offline</string>
+    <string name="please_connect_to_internet">Please connect to internet to view details</string>
+</resources>
